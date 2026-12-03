@@ -1,7 +1,7 @@
 ORDER = ['r', 'o', 'y', 'g', 'b', 'v']
 OPTIMAL_ORDER = ['r', 'v', 'b', 'g', 'y', 'o']
 
-INPUT_FILE = 'aoc2_input.txt'
+INPUT_FILE = 'input/aoc2_input.txt'
 
 def main():
     print(task1())
