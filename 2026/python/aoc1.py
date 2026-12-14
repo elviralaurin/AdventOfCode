@@ -4,7 +4,7 @@
 # Find the three most common numbers in ids. The answer to the puzzle is their product.
 
 # Puzzle input
-INPUT_FILE = 'input/aoc1_input.txt'
+INPUT_FILE = '../input/aoc1_input.txt'
 
 with open(INPUT_FILE, 'r') as file:
     ids = file.readlines()
